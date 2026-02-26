@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart PiP Screen Share</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>Screen Share PiP</h1>
+    <p id="status">Status: Idle</p>
+
+    <video id="video" hidden></video>
+
+    <div class="controls">
+      <button id="startBtn">Start Share</button>
+      <button id="pipBtn" disabled>PiP Mode</button>
+      <button id="stopBtn" disabled>Stop</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
